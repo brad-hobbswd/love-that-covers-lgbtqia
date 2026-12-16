@@ -2514,3 +2514,69 @@ footer.footer .footer-checker,
   #footer .footer-bottom{align-items:flex-start!important;flex-direction:column!important;gap:9px!important;margin-top:14px!important}
   #footer .footer-copy{text-align:left!important}
 }
+
+
+/* Center the editions feature and legal footer consistently on every page */
+#footer .love-covers-collection{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  justify-content:center!important;
+  box-sizing:border-box!important;
+  width:100%!important;
+  max-width:100%!important;
+  margin:0 auto!important;
+  padding:22px 20px 24px!important;
+  text-align:center!important;
+}
+#footer .ltc-series-label,
+#footer .ltc-series-copy{
+  width:100%!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+  text-align:center!important;
+}
+#footer .ltc-series-links{
+  display:flex!important;
+  width:100%!important;
+  justify-content:center!important;
+  align-items:stretch!important;
+  margin:0 auto!important;
+}
+#footer .footer-bottom{
+  display:flex!important;
+  width:100%!important;
+  max-width:1120px!important;
+  box-sizing:border-box!important;
+  margin:16px auto 0!important;
+  padding:0 10px!important;
+  justify-content:center!important;
+  align-items:center!important;
+  text-align:center!important;
+  gap:12px 28px!important;
+}
+#footer .footer-copy{
+  text-align:center!important;
+  margin:0 auto!important;
+}
+#footer .footer-legal-links{
+  justify-content:center!important;
+  margin:0 auto!important;
+}
+@media(max-width:760px){
+  #footer .love-covers-collection{
+    padding:20px 12px!important;
+  }
+  #footer .ltc-series-links{
+    justify-content:center!important;
+  }
+  #footer .footer-bottom{
+    flex-direction:column!important;
+    align-items:center!important;
+    justify-content:center!important;
+    padding:0!important;
+    gap:10px!important;
+  }
+  #footer .footer-copy{text-align:center!important}
+  #footer .footer-legal-links{justify-content:center!important}
+}
