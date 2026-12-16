@@ -2131,3 +2131,102 @@ footer.footer .footer-checker,
 .ltc-series-links a:hover{transform:translateY(-2px);background:rgba(216,182,95,.10)}
 .ltc-series-links a span{display:block;font-size:.78rem;font-weight:500;color:var(--muted);margin-top:5px}
 @media(max-width:640px){.ltc-series-links{display:grid;grid-template-columns:1fr}.ltc-series-links a{min-width:0}}
+
+
+/* =========================================================
+   SITE-WIDE FOOTER REPAIR — shared by every page
+   Remove the checkerboard and keep the footer compact,
+   readable, full-width, and limited to author/book/copyright.
+========================================================= */
+#footer{
+  display:block!important;
+  width:100%!important;
+  max-width:none!important;
+  margin:0!important;
+  padding:0!important;
+}
+#footer .footer-compact,
+#footer footer.footer-compact{
+  display:block!important;
+  position:relative!important;
+  isolation:isolate!important;
+  box-sizing:border-box!important;
+  width:100%!important;
+  max-width:none!important;
+  min-height:0!important;
+  height:auto!important;
+  margin:0!important;
+  padding:24px 20px 18px!important;
+  overflow:hidden!important;
+  text-align:center!important;
+  color:#f8f1e8!important;
+  background:#392d29!important;
+  background-image:none!important;
+  border:0!important;
+  border-top:4px solid transparent!important;
+  border-image:linear-gradient(90deg,#b9473b 0%,#d18b3b 17%,#d8bd43 33%,#648d45 50%,#54819b 67%,#403d66 83%,#8b4777 100%) 1!important;
+  box-shadow:none!important;
+}
+#footer .footer-compact::before,
+#footer .footer-compact::after,
+#footer .footer-compact .footer-checker{
+  content:none!important;
+  display:none!important;
+}
+#footer .footer-compact-inner{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:4px!important;
+  width:min(100%,1000px)!important;
+  margin:0 auto!important;
+  padding:0!important;
+  text-align:center!important;
+}
+#footer .footer-compact-inner p{
+  display:block!important;
+  width:auto!important;
+  max-width:100%!important;
+  margin:0!important;
+  padding:0!important;
+  opacity:1!important;
+  text-align:center!important;
+  text-shadow:none!important;
+}
+#footer .footer-author{
+  color:#fffaf2!important;
+  font-family:"Playfair Display",Georgia,serif!important;
+  font-size:1.15rem!important;
+  font-weight:700!important;
+  line-height:1.35!important;
+  letter-spacing:.025em!important;
+}
+#footer .footer-book-title{
+  color:#f0d7b2!important;
+  font-family:Inter,Arial,sans-serif!important;
+  font-size:.88rem!important;
+  font-weight:600!important;
+  line-height:1.5!important;
+}
+#footer .footer-book-title span{
+  color:#eadfd3!important;
+  font-weight:500!important;
+}
+#footer .footer-copyright{
+  margin-top:7px!important;
+  color:#e5d9ce!important;
+  font-family:Inter,Arial,sans-serif!important;
+  font-size:.76rem!important;
+  font-weight:400!important;
+  line-height:1.5!important;
+}
+@media(max-width:700px){
+  #footer .footer-compact,
+  #footer footer.footer-compact{
+    padding:21px 16px 17px!important;
+  }
+  #footer .footer-author{font-size:1.05rem!important}
+  #footer .footer-book-title{font-size:.82rem!important}
+  #footer .footer-copyright{font-size:.72rem!important}
+}
