@@ -2230,3 +2230,287 @@ footer.footer .footer-checker,
   #footer .footer-book-title{font-size:.82rem!important}
   #footer .footer-copyright{font-size:.72rem!important}
 }
+
+
+/* =========================================================
+   RESTORED FULL FOOTER — retain all original content while
+   correcting the low-contrast text and heavy checker pattern.
+========================================================= */
+#footer{
+  width:100%!important;
+  max-width:none!important;
+  margin:0!important;
+  padding:0!important;
+}
+#footer footer.footer{
+  display:block!important;
+  box-sizing:border-box!important;
+  width:100%!important;
+  max-width:none!important;
+  height:auto!important;
+  min-height:0!important;
+  margin:0!important;
+  padding:34px clamp(20px,5vw,64px) 22px!important;
+  overflow:hidden!important;
+  color:#f5eee5!important;
+  background-color:#392d29!important;
+  background-image:conic-gradient(#443630 25%,#392d29 0 50%,#443630 0 75%,#392d29 0)!important;
+  background-size:46px 46px!important;
+  background-repeat:repeat!important;
+  border:0!important;
+  border-top:5px solid transparent!important;
+  border-image:var(--rainbow) 1!important;
+  box-shadow:none!important;
+}
+#footer .footer-checker{display:none!important}
+#footer .footer-grid{
+  display:grid!important;
+  grid-template-columns:1.2fr .65fr 1.15fr!important;
+  gap:clamp(22px,4vw,52px)!important;
+  align-items:start!important;
+  width:min(1120px,100%)!important;
+  max-width:1120px!important;
+  margin:0 auto!important;
+  padding:8px 0 28px!important;
+}
+#footer .footer-grid section{
+  display:block!important;
+  min-width:0!important;
+  width:auto!important;
+  max-width:none!important;
+  margin:0!important;
+  padding:0!important;
+  text-align:left!important;
+  color:#f5eee5!important;
+  border:0!important;
+}
+#footer .footer-grid h3{
+  margin:0 0 12px!important;
+  color:#f0d3a0!important;
+  font-family:"Playfair Display",Georgia,serif!important;
+  font-size:1.08rem!important;
+  font-weight:700!important;
+  line-height:1.35!important;
+  letter-spacing:.045em!important;
+  text-transform:uppercase!important;
+}
+#footer .footer-about .footer-quilt{
+  display:flex!important;
+  justify-content:flex-start!important;
+  align-items:center!important;
+  gap:6px!important;
+  width:auto!important;
+  margin:0 0 20px!important;
+  padding:0!important;
+}
+#footer .footer-quilt span{
+  display:block!important;
+  width:17px!important;
+  height:17px!important;
+  flex:0 0 17px!important;
+  border:1px solid rgba(255,255,255,.38)!important;
+  transform:none!important;
+  border-radius:2px!important;
+}
+#footer .footer-about .footer-name{
+  margin:0 0 6px!important;
+  color:#fff6e8!important;
+  font-family:"Playfair Display",Georgia,serif!important;
+  font-size:1.45rem!important;
+  line-height:1.2!important;
+  letter-spacing:0!important;
+  text-transform:none!important;
+}
+#footer .footer-about .footer-book{
+  margin:0 0 10px!important;
+  color:#e7c99a!important;
+  font-family:Inter,Arial,sans-serif!important;
+  font-size:.78rem!important;
+  font-weight:700!important;
+  line-height:1.55!important;
+  letter-spacing:.08em!important;
+  text-transform:uppercase!important;
+}
+#footer .footer-about .footer-message,
+#footer .footer-support p{
+  margin:0!important;
+  color:#f1e7dc!important;
+  font-family:Georgia,"Times New Roman",serif!important;
+  font-size:.92rem!important;
+  font-weight:400!important;
+  line-height:1.7!important;
+  opacity:1!important;
+}
+#footer .footer-explore a{
+  display:block!important;
+  width:fit-content!important;
+  margin:0 0 8px!important;
+  padding:0!important;
+  color:#f4e9dc!important;
+  font-family:Georgia,"Times New Roman",serif!important;
+  font-size:.9rem!important;
+  line-height:1.45!important;
+  text-decoration:none!important;
+}
+#footer .footer-explore a:hover,
+#footer .footer-legal-links a:hover{
+  color:#f0c77e!important;
+  text-decoration:underline!important;
+  text-underline-offset:3px!important;
+}
+#footer .donation-buttons{
+  display:flex!important;
+  flex-wrap:wrap!important;
+  justify-content:flex-start!important;
+  align-items:center!important;
+  gap:9px!important;
+  margin:12px 0 0!important;
+}
+#footer .donation-buttons .donate-btn{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  min-width:112px!important;
+  margin:0!important;
+  padding:9px 15px!important;
+  border:1px solid #d18a70!important;
+  border-radius:4px!important;
+  background:#a94e3e!important;
+  color:#fff8ef!important;
+  font:700 .75rem/1.3 Inter,Arial,sans-serif!important;
+  letter-spacing:.04em!important;
+  text-decoration:none!important;
+  text-transform:uppercase!important;
+  box-shadow:none!important;
+}
+#footer .donation-buttons .donate-btn:hover{
+  background:#c16a52!important;
+  color:#fff!important;
+}
+#footer .love-covers-collection{
+  display:block!important;
+  width:min(920px,100%)!important;
+  max-width:920px!important;
+  margin:0 auto!important;
+  padding:20px 10px 22px!important;
+  border-top:1px solid rgba(242,225,205,.24)!important;
+  border-bottom:1px solid rgba(242,225,205,.24)!important;
+  text-align:center!important;
+}
+#footer .ltc-series-label{
+  margin:0!important;
+  color:#edc47e!important;
+  font-family:Inter,Arial,sans-serif!important;
+  font-size:.72rem!important;
+  font-weight:800!important;
+  line-height:1.5!important;
+  letter-spacing:.16em!important;
+  text-transform:uppercase!important;
+}
+#footer .ltc-series-copy{
+  max-width:680px!important;
+  margin:9px auto 16px!important;
+  color:#f1e7dc!important;
+  font-family:Georgia,"Times New Roman",serif!important;
+  font-size:.98rem!important;
+  line-height:1.6!important;
+}
+#footer .ltc-series-links{
+  display:flex!important;
+  justify-content:center!important;
+  align-items:stretch!important;
+  gap:14px!important;
+  flex-wrap:wrap!important;
+}
+#footer .ltc-series-links a{
+  display:block!important;
+  min-width:220px!important;
+  padding:10px 18px!important;
+  border:1px solid rgba(232,196,137,.55)!important;
+  border-radius:4px!important;
+  background:rgba(255,255,255,.035)!important;
+  color:#f2d29d!important;
+  font-family:"Playfair Display",Georgia,serif!important;
+  font-size:.95rem!important;
+  font-weight:700!important;
+  line-height:1.4!important;
+  text-decoration:none!important;
+  transition:background .2s ease,border-color .2s ease!important;
+}
+#footer .ltc-series-links a:hover{
+  background:rgba(255,255,255,.09)!important;
+  border-color:#e8c489!important;
+  transform:none!important;
+}
+#footer .ltc-series-links a span{
+  display:block!important;
+  margin-top:4px!important;
+  color:#e8ded2!important;
+  font-family:Inter,Arial,sans-serif!important;
+  font-size:.74rem!important;
+  font-weight:400!important;
+  line-height:1.5!important;
+}
+#footer .footer-bottom{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  flex-wrap:wrap!important;
+  gap:10px 20px!important;
+  width:min(1120px,100%)!important;
+  max-width:1120px!important;
+  margin:15px auto 0!important;
+  padding:0!important;
+  border:0!important;
+}
+#footer .footer-copy{
+  width:auto!important;
+  max-width:100%!important;
+  margin:0!important;
+  padding:0!important;
+  color:#e9ded2!important;
+  font-family:Inter,Arial,sans-serif!important;
+  font-size:.75rem!important;
+  line-height:1.55!important;
+  text-align:left!important;
+}
+#footer .footer-legal-links{
+  display:flex!important;
+  flex-wrap:wrap!important;
+  align-items:center!important;
+  gap:8px 17px!important;
+}
+#footer .footer-legal-links a{
+  color:#f0e4d8!important;
+  font-family:Inter,Arial,sans-serif!important;
+  font-size:.76rem!important;
+  font-weight:600!important;
+  line-height:1.5!important;
+  text-decoration:underline!important;
+  text-decoration-color:rgba(240,228,216,.45)!important;
+  text-underline-offset:3px!important;
+}
+@media(max-width:760px){
+  #footer footer.footer{
+    padding:28px 20px 20px!important;
+    background-size:38px 38px!important;
+  }
+  #footer .footer-grid{
+    grid-template-columns:1fr!important;
+    gap:22px!important;
+    padding:4px 0 22px!important;
+  }
+  #footer .footer-grid section{
+    text-align:left!important;
+  }
+  #footer .footer-grid section+section{
+    padding-top:18px!important;
+    border-top:1px solid rgba(242,225,205,.2)!important;
+  }
+  #footer .footer-about .footer-quilt{margin-bottom:15px!important}
+  #footer .love-covers-collection{padding:18px 0 20px!important}
+  #footer .ltc-series-links{display:grid!important;grid-template-columns:1fr!important;gap:9px!important}
+  #footer .ltc-series-links a{min-width:0!important}
+  #footer .footer-bottom{align-items:flex-start!important;flex-direction:column!important;gap:9px!important;margin-top:14px!important}
+  #footer .footer-copy{text-align:left!important}
+}
